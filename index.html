@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+</head>
+<body>
+    Hello World
+    <script> 
+    
+        const students = [
+            {
+                firstName: "Denize",
+                lastName: "Chloie",
+                Address: "Marikina"
+            },
+             {
+                firstName: "Nath",
+                lastName: "Pogi",
+                Address: "Marikina"
+            },
+            {
+                firstName: "Bry",
+                lastName: "Suu",
+                Address: "Rizal"
+            },
+            {
+                firstName: "Aldous",
+                lastName: "Explane",
+                Address: "Rizal"
+            }
+        ]
+
+        // const Denize = students.find((student) => student.firstName === "Denize");
+        // const Bry = students.find((student) => student.firstName === "Bry");
+
+        // console.log(`found ${Denize.firstName} ${Denize.lastName} who lives in ${Denize.Address}`)
+        // console.log(`${Bry.firstName}`)
+
+        //filter
+        const marikina = students.filter((student) => student.Address === "Marikina");
+        const rizal = students.filter((student) => student.Address === "Rizal");
+
+        console.log("Students from Marikina");
+        marikina.forEach(student => {
+        console.log(`found ${student.firstName} ${student.lastName} who lives in ${student.Address}`)    
+        });
+
+        console.log("Students from Rizal");
+        rizal.forEach(student => {
+        console.log(`found ${student.firstName} ${student.lastName} who lives in ${student.Address}`)    
+        });
+
+        //ternary
+        if (marikina.length > 0){
+            console.log("There are students in marikina")
+        }else{
+            console.log("There are no students in marikina")
+        }
+
+        const hasRizal = rizal? true : false;
+
+        rizal
+        ? console.log("There are students from rizal")
+        : "There are no students from rizal";
+    
+    </script>
+</body>
+</html>
